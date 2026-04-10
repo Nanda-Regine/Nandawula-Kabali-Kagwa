@@ -11,7 +11,7 @@
 <p>
   <a href="https://creativelynanda.co.za"><img src="https://img.shields.io/badge/Portfolio-creativelynanda.co.za-2D4A22?style=for-the-badge&logo=vercel&logoColor=C9A84C"/></a>
   <a href="https://linkedin.com/in/nandawula-kabali-kagwa"><img src="https://img.shields.io/badge/LinkedIn-Nandawula_Kabali--Kagwa-0A66C2?style=for-the-badge&logo=linkedin"/></a>
-  <a href="mailto:hello@mirembemuse.co.za"><img src="https://img.shields.io/badge/Email-hello@mirembemuse.co.za-C9A84C?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+  <a href="mailto:hello@creativelynanda.co.za"><img src="https://img.shields.io/badge/Email-hello@mirembemuse.co.za-C9A84C?style=for-the-badge&logo=gmail&logoColor=white"/></a>
 </p>
 
 <br/>
